@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Muneeb Bukhari - Reel & Video Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">SMB</div>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Syed Muneeb Bukhari</h1>
+            <p class="munna">Reel & Video Editor | Crafting Stories Through Visuals</p>
+            <a href="#portfolio" class="cta-btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hi, I'm Syed Muneeb Bukhari, a passionate reel and video editor with over 5 years of experience in creating engaging content for social media, commercials, and documentaries. I specialize in CapCut , VN , Adobe Premiere Pro, After Effects, and DaVinci Resolve to bring ideas to life.</p>
+            <img src="Picsart_25-09-03_22-23-40-897 2.jpg" alt="Syed Muneeb Bukhari" class="profile-img">
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>Video Editing</h3>
+                    <p>Expert in CapCut and VN for seamless edits.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Color Grading</h3>
+                    <p>Using Lightroom , CapCut for cinematic looks.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Motion Graphics</h3>
+                    <p>Creating dynamic animations and effects.</p>
+                </div>
+                <div class="skill-item">
+                    <h3>Sound Design</h3>
+                    <p>Integrating audio for immersive experiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <section id="portfolio">
+    <div class="container">
+      <h2>My Video Reels</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item" onclick="openModal('reel1')">
+          <video src="reel1.mp4" muted loop></video>
+          <h3>Social Media Reel</h3>
+        </div>
+        <div class="portfolio-item" onclick="openModal('reel2')">
+          <video src="reel2.mp4" muted loop></video>
+          <h3>Commercial Edit</h3>
+        </div>
+        <div class="portfolio-item" onclick="openModal('reel3')">
+          <video src="reel3.mp4" muted loop></video>
+          <h3>Documentary Clip</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <div id="modal-body"></div>
+  </div>
+
+ 
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+            <!-- <p>Email: syedmuneebbukhari@example.com | Phone: +1 (123) 456-7890</p> -->
+        </div>
+    </section>
+
+   <footer style="background-color: #111; color: #f1f1f1; padding: 30px 10px; text-align: center; font-family: 'Poppins', sans-serif;">
+  <p style="font-size: 15px; margin: 5px 0;">&copy; <span id="year"></span> Syed Muneeb Bukhari. All rights reserved.</p>
+  
+  <div style="margin-top: 10px; font-size: 14px; line-height: 1.8;">
+    <p>📞 <a href="tel:+917889955684" style="color: #00adb5; text-decoration: none;">+91 78899 55684</a></p>
+    <p>✉️ <a href="mailto:syedshafi309@gmail.com" style="color: #00adb5; text-decoration: none;">syedshafi309@gmail.com</a></p>
+    <p>📸 <a href="https://www.instagram.com/_muneebbbb_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" style="color: #00adb5; text-decoration: none;">@_muneebbbb_</a></p>
+  </div>
+
+  <div style="margin-top: 15px; font-size: 13px; color: #999;">
+    <p>Designed & Developed with ❤️ by Syed Muneeb Bukhari</p>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</footer>
+
+
+    <script src<script async src="https://www.instagram.com/embed.js"></script>="script.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
